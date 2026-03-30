@@ -1,0 +1,4 @@
+Dec 10 02:15:01 server sshd[1234]: Failed password for root from 192.168.1.100 port 22 ssh2
+Dec 10 14:30:00 server sshd[5678]: Accepted password for alice from 10.0.0.5 port 4422 ssh2
+Dec 10 14:35:00 server sudo[9999]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Dec 10 23:42:00 server useradd[1111]: new user: name=backdoor, UID=0, GID=0
